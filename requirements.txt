@@ -1,6 +1,7 @@
-# Librerías del notebook (EDA_Analisis_Exploratorio.ipynb)
+# Librerías del notebook (Notebook_NoSQL.ipynb)
 pandas>=2.0.0
 numpy>=1.24.0
 matplotlib>=3.7.0
 seaborn>=0.12.0
 pymongo>=4.6.0
+
