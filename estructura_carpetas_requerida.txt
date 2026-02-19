@@ -1,4 +1,4 @@
-Estructura de carpetas para la carga de archivos (EDA_Analisis_Exploratorio.ipynb)
+Estructura de carpetas para la carga de archivos (Notebook_NoSQL.ipynb)
 ===============================================================================
 Rutas relativas al directorio de trabajo (raíz del repositorio).
 
@@ -11,3 +11,4 @@ Actividad/
     │   └── terrazas202312.csv
     └── airbnb/
         └── airbnb_listings.json
+
