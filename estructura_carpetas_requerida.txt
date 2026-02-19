@@ -1,0 +1,13 @@
+Estructura de carpetas para la carga de archivos (EDA_Analisis_Exploratorio.ipynb)
+===============================================================================
+Rutas relativas al directorio de trabajo (raíz del repositorio).
+
+Actividad/
+└── doc_files/
+    ├── csv_files_raw/
+    │   ├── actividadeconomica202312.csv
+    │   ├── licencias202312.csv
+    │   ├── locales202312.csv
+    │   └── terrazas202312.csv
+    └── airbnb/
+        └── airbnb_listings.json
